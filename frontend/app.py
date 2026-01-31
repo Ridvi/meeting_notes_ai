@@ -29,4 +29,4 @@ if audio_file:
             st.text_area(
                 "Transcript",
                 value=output["transcript"],
-                height=300
+                height=300)
